@@ -17,8 +17,8 @@ export function HeroSection() {
   return (
     <section aria-label="Introduction" className="relative min-h-[100svh] overflow-hidden bg-emerald text-ivory">
       <div className="mx-auto grid min-h-[100svh] max-w-page grid-cols-1 items-center gap-8 px-5 pb-10 pt-24 sm:gap-10 md:grid-cols-2 md:gap-12 md:px-10 md:pb-14 md:pt-28">
-        <div className="order-1 md:order-2">
-          <div className="relative mx-auto aspect-[768/840] w-full max-w-[390px] overflow-hidden rounded-2xl md:max-w-none">
+        <div className="order-1 md:order-2 md:justify-self-end">
+          <div className="relative mx-auto aspect-[768/840] w-full max-w-[390px] overflow-hidden rounded-2xl shadow-[0_24px_70px_rgba(0,0,0,0.2)] ring-1 ring-inset ring-ivory/20 md:mx-0 md:max-w-[500px] xl:max-w-[540px]">
             <CinematicMedia image={media.images.hero} video={media.videos.hero} alt="A woman meditating in a green field beneath the words Pause, Reflect, Choose" priority zoom={false} />
           </div>
           <p className="mt-4 hidden text-right text-[10px] uppercase tracking-[0.25em] text-ivory/50 xl:block">

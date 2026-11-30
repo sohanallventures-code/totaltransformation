@@ -41,7 +41,7 @@ export function CinematicMedia({ image, video, alt, priority = false, zoom = tru
             <source src={video} type="video/mp4" onError={() => setFailed(true)} />
           </video> :
 
-        <img src={image} alt={alt} loading={priority ? 'eager' : 'lazy'} decoding="async" className="h-full w-full object-contain" />
+        <img src={image} alt={alt} loading={priority ? 'eager' : 'lazy'} decoding="async" className="h-full w-full object-cover" />
         }
       </motion.div>
     </div>);
